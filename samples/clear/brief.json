@@ -1,0 +1,208 @@
+{
+  "request": {
+    "role": "Data Analyst",
+    "location": "Bangalore",
+    "seniority": null,
+    "work_mode": null,
+    "currency": null,
+    "notes": null
+  },
+  "summary": "In Bangalore, 16 relevant Data Analyst postings were found over the last 30 days. The market shows a healthy spread of employers and recent postings, with a median age of 5.3 days.",
+  "insights": [
+    {
+      "statement": "16 relevant postings were found in Bangalore over the last 30 days.",
+      "metric": "demand",
+      "confidence": "Medium",
+      "postings_behind": 16
+    },
+    {
+      "statement": "No postings disclose pay.",
+      "metric": "compensation",
+      "confidence": "Low",
+      "postings_behind": 0
+    },
+    {
+      "statement": "SQL is mentioned in 3 of the 16 postings with skill data.",
+      "metric": "skills",
+      "confidence": "Medium",
+      "postings_behind": 16
+    },
+    {
+      "statement": "15 distinct employers posted these roles.",
+      "metric": "employers",
+      "confidence": "Medium",
+      "postings_behind": 16
+    },
+    {
+      "statement": "Median age of postings is 5.3 days.",
+      "metric": "recency",
+      "confidence": "Medium",
+      "postings_behind": 16
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Data Analyst",
+    "salary_band": null,
+    "lead_skills": [
+      "SQL",
+      "Power BI",
+      "Python",
+      "data analysis",
+      "Machine Learning"
+    ]
+  },
+  "hiring_outlook": {
+    "label": "Favourable",
+    "reason": "Demand signals suggest a healthy market with many employers posting roles across Bangalore."
+  },
+  "stats": {
+    "country": "in",
+    "currency": "INR",
+    "postings_fetched": 40,
+    "postings_after_dedupe": 23,
+    "postings_relevant": 16,
+    "postings_analysed_by_llm": 16,
+    "median_age_days": 5.3,
+    "share_posted_last_14_days": 1.0,
+    "dated_postings": 16,
+    "employers_n": 15,
+    "top_employers": [
+      {
+        "name": "whitefield careers",
+        "postings": 2
+      },
+      {
+        "name": "S&P Global",
+        "postings": 1
+      },
+      {
+        "name": "HARMAN India",
+        "postings": 1
+      },
+      {
+        "name": "Moody's",
+        "postings": 1
+      },
+      {
+        "name": "Talent Leads Consultants",
+        "postings": 1
+      },
+      {
+        "name": "Eurofins",
+        "postings": 1
+      },
+      {
+        "name": "First Citizens India",
+        "postings": 1
+      },
+      {
+        "name": "AIRBUS INDIA PRIVATE LIMITED",
+        "postings": 1
+      }
+    ],
+    "top_titles": [
+      "Business Analyst (Data Analysis)",
+      "Data Analyst",
+      "Analyst- MDM Data Steward",
+      "Senior Financial Data Analyst",
+      "Data Analyst (Power BI, Python, SQL)- Internal Audit domain, Bangalore"
+    ],
+    "salary_n": 0,
+    "salary_disclosure_share": 0.0,
+    "salary_median": null,
+    "salary_p25": null,
+    "salary_p75": null,
+    "salary_corrected": 0,
+    "salary_dropped": 0,
+    "skills_n": 16,
+    "top_skills": [
+      {
+        "skill": "SQL",
+        "postings": 3,
+        "share": 0.1875
+      },
+      {
+        "skill": "Power BI",
+        "postings": 2,
+        "share": 0.125
+      },
+      {
+        "skill": "Python",
+        "postings": 2,
+        "share": 0.125
+      },
+      {
+        "skill": "data analysis",
+        "postings": 2,
+        "share": 0.125
+      },
+      {
+        "skill": "Machine Learning",
+        "postings": 2,
+        "share": 0.125
+      },
+      {
+        "skill": "user stories",
+        "postings": 2,
+        "share": 0.125
+      },
+      {
+        "skill": "automation pipelines",
+        "postings": 1,
+        "share": 0.0625
+      },
+      {
+        "skill": "data platforms",
+        "postings": 1,
+        "share": 0.0625
+      },
+      {
+        "skill": "GenAI tools",
+        "postings": 1,
+        "share": 0.0625
+      },
+      {
+        "skill": "data extraction",
+        "postings": 1,
+        "share": 0.0625
+      },
+      {
+        "skill": "data governance",
+        "postings": 1,
+        "share": 0.0625
+      },
+      {
+        "skill": "data quality",
+        "postings": 1,
+        "share": 0.0625
+      },
+      {
+        "skill": "data stewardship",
+        "postings": 1,
+        "share": 0.0625
+      },
+      {
+        "skill": "Master Data Management",
+        "postings": 1,
+        "share": 0.0625
+      },
+      {
+        "skill": "Excel",
+        "postings": 1,
+        "share": 0.0625
+      }
+    ]
+  },
+  "run_notes": {
+    "questions_asked": [],
+    "postings_analysed": 16,
+    "search_attempts": [
+      "Plan: market=in, where='Bangalore', titles=['Data Analyst', 'Business Analyst'], last 30 days. Targeting recent postings in Bangalore for Data Analyst roles, including common variations to capture a broad set of relevant listings.",
+      "Fetch attempt 1: 5 API calls (0 failed), 40 postings returned, 17 duplicates removed, 0 malformed skipped; 23 unique, 22 relevant by title (need 20)."
+    ],
+    "assumptions": [
+      "Pay is shown in INR, the local currency of the searched market, as annual figures. Pay that a data source only estimates is excluded; only employer-disclosed pay is used."
+    ],
+    "warnings": []
+  }
+}

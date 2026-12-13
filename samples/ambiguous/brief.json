@@ -1,0 +1,227 @@
+{
+  "request": {
+    "role": "Software Engineer",
+    "location": "Dallas, Texas",
+    "seniority": null,
+    "work_mode": null,
+    "currency": null,
+    "notes": null
+  },
+  "summary": "The data covers Texas over the last 90 days, not just Dallas. In this period, 35 software engineer postings were analyzed, with 88% posted in the last 14 days and a median age of 4.3 days. The roles are spread across 31 employers, with a median salary of $172,392.",
+  "insights": [
+    {
+      "statement": "35 postings were analyzed in Texas over the last 90 days, with 88% posted in the last 14 days.",
+      "metric": "demand",
+      "confidence": "High",
+      "postings_behind": 35
+    },
+    {
+      "statement": "The median age of postings is 4.3 days, indicating a fresh market.",
+      "metric": "recency",
+      "confidence": "High",
+      "postings_behind": 35
+    },
+    {
+      "statement": "31 distinct employers posted roles, with Fujitsu, Equinix, TEKsystems, and The Ranger Group each posting 2 roles.",
+      "metric": "employers",
+      "confidence": "High",
+      "postings_behind": 35
+    },
+    {
+      "statement": "Python is mentioned in 8 of the 25 postings with skill data.",
+      "metric": "skills",
+      "confidence": "Medium",
+      "postings_behind": 25
+    },
+    {
+      "statement": "11 postings disclose pay, representing 31% of postings, with a median salary of $172,392.",
+      "metric": "compensation",
+      "confidence": "Medium",
+      "postings_behind": 11
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Software Engineer",
+    "salary_band": {
+      "low": 129000.0,
+      "high": 193545.0,
+      "currency": "USD",
+      "period": "year",
+      "basis": "middle 50% of 11 employer-disclosed annual salaries"
+    },
+    "lead_skills": [
+      "Python",
+      "React",
+      "Java",
+      "JavaScript",
+      "C#"
+    ]
+  },
+  "hiring_outlook": {
+    "label": "Favourable",
+    "reason": "35 postings across 31 employers with a median salary of $172k and a high share of recent postings."
+  },
+  "stats": {
+    "country": "us",
+    "currency": "USD",
+    "postings_fetched": 79,
+    "postings_after_dedupe": 66,
+    "postings_relevant": 35,
+    "postings_analysed_by_llm": 35,
+    "median_age_days": 4.3,
+    "share_posted_last_14_days": 0.8857,
+    "dated_postings": 35,
+    "employers_n": 31,
+    "top_employers": [
+      {
+        "name": "Fujitsu",
+        "postings": 2
+      },
+      {
+        "name": "Equinix",
+        "postings": 2
+      },
+      {
+        "name": "TEKsystems",
+        "postings": 2
+      },
+      {
+        "name": "The Ranger Group",
+        "postings": 2
+      },
+      {
+        "name": "R Systems",
+        "postings": 1
+      },
+      {
+        "name": "Raytheon",
+        "postings": 1
+      },
+      {
+        "name": "Zipline",
+        "postings": 1
+      },
+      {
+        "name": "Dimensional Fund Advisors, L.P.",
+        "postings": 1
+      }
+    ],
+    "top_titles": [
+      "Principal Software Engineer – (Python, SQL, ETL/ELT)",
+      "Sr Principal Real-time Software Engineer",
+      "Software Engineer, Applications (Application Services / AS)",
+      "Senior Software Engineer, Maintenance Systems",
+      "Senior Software Engineer -  Network"
+    ],
+    "salary_n": 11,
+    "salary_disclosure_share": 0.3143,
+    "salary_median": 172392.0,
+    "salary_p25": 129000.0,
+    "salary_p75": 193545.0,
+    "salary_corrected": 0,
+    "salary_dropped": 0,
+    "skills_n": 25,
+    "top_skills": [
+      {
+        "skill": "Python",
+        "postings": 8,
+        "share": 0.32
+      },
+      {
+        "skill": "React",
+        "postings": 7,
+        "share": 0.28
+      },
+      {
+        "skill": "Java",
+        "postings": 6,
+        "share": 0.24
+      },
+      {
+        "skill": "JavaScript",
+        "postings": 4,
+        "share": 0.16
+      },
+      {
+        "skill": "C#",
+        "postings": 3,
+        "share": 0.12
+      },
+      {
+        "skill": "Go",
+        "postings": 3,
+        "share": 0.12
+      },
+      {
+        "skill": "AWS",
+        "postings": 3,
+        "share": 0.12
+      },
+      {
+        "skill": "GitHub",
+        "postings": 3,
+        "share": 0.12
+      },
+      {
+        "skill": "REST APIs",
+        "postings": 3,
+        "share": 0.12
+      },
+      {
+        "skill": "Git",
+        "postings": 3,
+        "share": 0.12
+      },
+      {
+        "skill": "microservices",
+        "postings": 3,
+        "share": 0.12
+      },
+      {
+        "skill": "C++",
+        "postings": 2,
+        "share": 0.08
+      },
+      {
+        "skill": "Ruby on Rails",
+        "postings": 2,
+        "share": 0.08
+      },
+      {
+        "skill": "Spring Boot",
+        "postings": 2,
+        "share": 0.08
+      },
+      {
+        "skill": "Kafka",
+        "postings": 2,
+        "share": 0.08
+      }
+    ]
+  },
+  "run_notes": {
+    "questions_asked": [
+      {
+        "question": "What specific engineering discipline or role are you looking to hire?",
+        "answer": "software"
+      },
+      {
+        "question": "Which city in Texas would you like to target?",
+        "answer": "dallas"
+      }
+    ],
+    "postings_analysed": 35,
+    "search_attempts": [
+      "Plan: market=us, where='Dallas', titles=['Software Engineer', 'SDE', 'Software Developer', 'Full Stack Software Engineer'], last 30 days. Targeting Dallas, Texas for Software Engineer roles with common synonyms and abbreviation to capture a broad set of postings.",
+      "Fetch attempt 1: 5 API calls (0 failed), 29 postings returned, 5 duplicates removed, 0 malformed skipped; 24 unique, 17 relevant by title (need 20).",
+      "Broadened search (attempt 1): Expanded search to the entire state of Texas and increased the time window to 90 days to capture more recent and older postings. Added additional title synonyms to cover a wider range of job titles that employers use for similar roles.",
+      "Fetch attempt 2: 5 API calls (0 failed), 50 postings returned, 8 duplicates removed, 0 malformed skipped; 66 unique, 40 relevant by title (need 20)."
+    ],
+    "assumptions": [
+      "Interpretation after clarification: Role specified as software engineer and location specified as Dallas, Texas, which is a searchable place.",
+      "The search was broadened to get enough postings: it ended up covering 'Texas' over the last 90 days, so the figures describe that wider search, not only the originally requested place and period.",
+      "Pay is shown in USD, the local currency of the searched market, as annual figures. Pay that a data source only estimates is excluded; only employer-disclosed pay is used."
+    ],
+    "warnings": []
+  }
+}
