@@ -1,0 +1,11 @@
+langgraph>=1.0
+langchain>=1.0
+langchain-core>=1.0
+pydantic>=2.7
+python-dotenv>=1.0
+httpx>=0.27
+# Install ONE provider package for your chosen LLM (see .env.example):
+#   pip install langchain-anthropic     # Claude
+#   pip install langchain-openai        # GPT
+#   pip install langchain-google-genai  # Gemini (has a free tier)
+pytest>=8.0
